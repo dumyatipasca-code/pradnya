@@ -7,7 +7,10 @@ A-B. Link aplikasi SUDAH terpasang di index.html:
 
 C. Unggah ke GitHub Pages
 3. Buat repository baru di GitHub, misalnya: pradnya
-4. Unggah SEMUA isi folder ini (index.html, manifest.webmanifest, sw.js, folder icons).
+4. Unggah SEMUA 8 file ini langsung (tanpa folder): index.html, manifest.webmanifest, sw.js,
+   icon-192.png, icon-512.png, icon-512-maskable.png, apple-touch-icon.png, favicon.png
+   Di GitHub: Add file > Upload files > pilih semua file sekaligus > Commit changes.
+   Hapus folder/file lama yang tidak dipakai lagi.
 5. Settings > Pages > Branch: main, folder: / (root) > Save.
 6. Tunggu 1-2 menit. Link PWA: https://NAMA-AKUN.github.io/pradnya/
 

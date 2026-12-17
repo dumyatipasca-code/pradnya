@@ -1,7 +1,7 @@
 /* Service worker PRADNYA: menyimpan kerangka aplikasi agar cepat dibuka.
    Data (jurnal, absensi, nilai) tetap langsung ke Google Apps Script. */
-const CACHE = 'pradnya-v1';
-const FILES = ['./', './index.html', './manifest.webmanifest', './icons/logo.png', './icons/icon-192.png', './icons/icon-512.png', './icons/favicon.png'];
+const CACHE = 'pradnya-v2';
+const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './favicon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
