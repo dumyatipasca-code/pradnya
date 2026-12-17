@@ -1,0 +1,21 @@
+CARA MEMASANG PWA PRADNYA (supaya bisa diinstal di HP)
+=====================================================
+
+A-B. Link aplikasi SUDAH terpasang di index.html:
+   https://script.google.com/macros/s/AKfycbyCV8BIfAeWczZVKgNLQNeQQFtml03WsjdQDmN1VY5AtV_qv2QS88aJMLA-lDwhjisA/exec
+   (Jika suatu saat deployment baru dibuat dan link berubah, ganti nilai APP_URL di index.html.)
+
+C. Unggah ke GitHub Pages
+3. Buat repository baru di GitHub, misalnya: pradnya
+4. Unggah SEMUA isi folder ini (index.html, manifest.webmanifest, sw.js, folder icons).
+5. Settings > Pages > Branch: main, folder: / (root) > Save.
+6. Tunggu 1-2 menit. Link PWA: https://NAMA-AKUN.github.io/pradnya/
+
+D. Pasang di HP
+- Android (Chrome): buka link PWA > muncul ajakan "Pasang PRADNYA", atau menu ⋮ > Instal aplikasi / Tambahkan ke layar utama.
+- iPhone (Safari): buka link PWA > tombol Bagikan > Tambah ke Layar Utama.
+
+Catatan
+- Bagikan link GitHub Pages (bukan link /exec) ke guru-guru.
+- Jika kode Apps Script diperbarui dengan "Versi baru" pada deployment yang sama, link /exec tidak berubah, jadi PWA tidak perlu diubah.
+- Jika ikon/nama di PWA diubah, naikkan CACHE di sw.js (mis. pradnya-v2) supaya HP mengambil versi terbaru.
